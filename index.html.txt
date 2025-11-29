@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8">
+  <title>Hidden Flag Challenge</title>
+</head>
+<body>
+  <h1>🔍 Hidden Flag Challenge</h1>
+  <p>ابحث عن الفلاج المخفي… مو كل شي ظاهر!</p>
+
+  <!-- تلميح صغير -->
+  <!-- أحياناً الأسرار تكون في ملفات ثانية 😉 -->
+
+  <script src="secret.js"></script>
+</body>
+</html>
